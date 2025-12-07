@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Boutique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Boutique</h1>
+            <nav class="nav" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="index.html#products">Produits</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-section">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <p>Remplissez le formulaire ci-dessous et nous vous répondrons dès que possible.</p>
+
+            <form class="contact-form" action="mailto:votre@email.com" method="post" enctype="text/plain">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" required placeholder="Votre nom">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="votre@exemple.com">
+
+                <label for="subject">Sujet</label>
+                <input type="text" id="subject" name="subject" required placeholder="Objet de votre message">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Votre message..."></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+
+            <p style="margin-top:14px;color:#666;font-size:0.95rem;">Astuce: remplacez l'attribut <code>action</code> du formulaire par l'URL de votre endpoint (ou service comme Formspree) pour recevoir réellement les messages.</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Boutique. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
